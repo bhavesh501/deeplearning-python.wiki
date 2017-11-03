@@ -1,5 +1,5 @@
 <h1> output </h1>
-[..](https://github.com/bhavesh501/deeplearning-python/blob/master/deep-learning/assignments/assignment1/output.png)
+![..](https://github.com/bhavesh501/deeplearning-python/blob/master/deep-learning/assignments/assignment1/output.png)
 
 <h1> plot2d </h1>
 ![](https://github.com/bhavesh501/deeplearning-python/blob/master/deep-learning/assignments/assignment1/plot2d.png)
